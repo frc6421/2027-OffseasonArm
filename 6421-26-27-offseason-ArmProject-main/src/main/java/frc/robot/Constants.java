@@ -25,4 +25,11 @@ public final class Constants {
 
     // PID configuration
   }
+
+  public static class DriveTrainConstant(){
+    public static final int right_front_ID = 1;
+    public static final int right_back_ID = 2;
+    public static final int left_front_ID = 3;
+    public static final int left_back_ID = 4;
+  }
 }
